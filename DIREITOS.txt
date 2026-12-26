@@ -1,0 +1,5 @@
+Abracatapa. Copyright 2026. Todos os direitos reservados.
+
+O código, os desenhos, os nomes e os textos deste jogo não podem ser copiados, modificados, redistribuídos nem usados em outro projeto sem autorização por escrito de quem o criou. Estar visível na internet não dá licença de uso.
+
+Partes de terceiros, cada uma com a sua licença: three.js (MIT, lib/LICENCA-three.txt), PeerJS (MIT), supabase-js (MIT), fontes Lilita One e Nunito (SIL OFL).
