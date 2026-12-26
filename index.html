@@ -489,13 +489,13 @@ body.porta #bmenu,body.porta #bgm{visibility:hidden}body.porta #contaOv{flex-dir
 #ecEu.g1{--c:#a6e67a}#ecEu.g2{--c:#ffd65c}#ecEu.g3{--c:#ff9a7a}#ecEu.proc{--c:#ff8a5a}
 #ecPe{position:absolute;left:0;right:0;bottom:calc(10px + var(--sb));display:flex;flex-direction:column;align-items:center;gap:10px}#ecMag{display:flex;gap:12px;align-items:flex-end}#ecMag .grande{width:78px;height:78px;font-size:38px}
 #ecCards{position:fixed;right:calc(14px + var(--sr));top:calc(66px + var(--st));display:grid;gap:4px}#ecCards div{display:grid;grid-template-columns:26px 1fr auto auto;column-gap:7px;align-items:center;width:172px;box-sizing:border-box;padding:2px 9px 2px 3px;border-radius:8px;background:rgba(21,12,28,.78);border-left:4px solid var(--c)}#ecCards img{width:26px;height:26px;border-radius:6px}#ecCards b{font-size:13px;color:var(--c);overflow:hidden;text-overflow:ellipsis;white-space:nowrap}#ecCards span{font-size:13px}#ecCards i{font:800 14px var(--font-b);min-width:18px;text-align:right}#ecCards .p{background:rgba(110,40,24,.88)}#ecCards .eu{outline:2px solid #fff3cf}
-#ecVenda{position:fixed;inset:0;z-index:4;display:grid;place-content:center;justify-items:center;text-align:center;gap:4px;padding:20px;background:radial-gradient(circle at 50% 45%,#33203f 0,#170b20 62%)}#ecVenda[hidden]{display:none}#ecVenda h2{margin:0;font:400 44px/1.1 var(--font-d);color:#ff9a6a}#ecConta{font:400 150px/1 var(--font-d);color:#fff3cf;font-variant-numeric:tabular-nums}#ecVenda p{margin:0;font-weight:800;font-size:18px}#ecVenda .sub{font-size:16px;margin-top:14px;color:#ffe9b0}
+#ecVenda{position:fixed;z-index:5;pointer-events:none;left:50%;bottom:calc(112px + var(--sb));transform:translateX(-50%);display:grid;justify-items:center;text-align:center;gap:1px;width:max-content;max-width:min(560px,92vw);box-sizing:border-box;padding:8px 20px 10px;border-radius:14px;background:rgba(21,12,28,.82)}#ecVenda[hidden],#ecVenda [hidden]{display:none}#ecVenda h2{margin:0;font:400 27px/1.1 var(--font-d);color:#ff9a6a}#ecConta{font:800 18px/1.25 var(--font-b);color:#fff3cf;font-variant-numeric:tabular-nums}#ecVenda .sub{margin:0;font-weight:700;font-size:14px;color:#ffe9b0}
 .esconde #goldv{display:none!important}.esconde #banner{top:25%}.esconde #emo{bottom:calc(14px + var(--sb))}.esconde #feed{top:calc(150px + var(--st));left:calc(16px + var(--sl));right:auto;align-items:flex-start}
 @media(max-width:960px){html:not(.mob) #ecEu{width:200px;grid-template-columns:46px 1fr}html:not(.mob) #ecEu img,html:not(.mob) #ecEu>span{width:46px;height:46px;font-size:28px}html:not(.mob) #ecEu b{font-size:17px}html:not(.mob) #ecEu p{display:none}#ecCards div{width:134px}}
 .mob #ecCards{display:none}.mob #ecPe{left:auto;right:calc(12px + var(--sr));bottom:calc(12px + var(--sb));width:220px;height:170px}.mob #ecMag{display:block}.mob #ecMag .grande{width:108px;height:108px;right:0;bottom:0;font-size:50px;border-width:4px}.mob #ecMag .grande small{bottom:12px}.mob #ecMag [data-i="g"]{right:122px;bottom:6px}.mob.esconde #tsk{display:none}.mob.esconde #emo{bottom:calc(12px + var(--sb))}
 .phl #ecTopo{padding:3px 16px 4px;top:calc(6px + var(--st));grid-template-columns:auto auto;column-gap:10px;align-items:center}.phl #ecTempo{font-size:27px;grid-row:1/3}.phl #ecFase{font-size:13px}.phl #ecRod{font-size:10px}.phl #ecEu{width:auto;max-width:210px;top:calc(6px + var(--st));left:calc(8px + var(--sl));padding:3px 10px 3px 3px;grid-template-columns:38px auto;column-gap:8px;border-width:2px;border-radius:11px}.phl #ecEu img,.phl #ecEu>span{width:38px;height:38px;font-size:22px;border-radius:8px}.phl #ecEu b{font-size:15px}.phl #ecEu small{display:none}.phl #ecEu em{font-size:11px}.phl #ecEu p{display:none}
 .mob:not(.phl) #ecTopo{left:auto;right:calc(12px + var(--sr));transform:none;top:calc(56px + var(--st));padding:4px 14px}.mob:not(.phl) #ecEu{width:auto;max-width:200px;grid-template-columns:48px auto}.mob:not(.phl) #ecEu img,.mob:not(.phl) #ecEu>span{width:48px;height:48px;font-size:28px}.mob:not(.phl) #ecEu b{font-size:17px}.mob:not(.phl) #ecEu p{display:none}
-.phl #ecVenda h2{font-size:30px}.phl #ecConta{font-size:90px}.phl #ecVenda p{font-size:15px}.phl.esconde #feed{top:calc(62px + var(--st));left:auto;right:calc(8px + var(--sr));align-items:flex-end}
+.phl #ecVenda{bottom:calc(8px + var(--sb));padding:3px 14px 5px;max-width:none;white-space:nowrap}.phl #ecVenda h2{font-size:17px}.phl #ecConta{font-size:14px}.phl #ecVenda .sub{display:none}.mob:not(.phl) #ecVenda{bottom:calc(200px + var(--sb))}.phl.esconde #feed{top:calc(62px + var(--st));left:auto;right:calc(8px + var(--sr));align-items:flex-end}
 @media(prefers-reduced-motion:reduce){#crPista img{transition:none}}
 </style>
 
@@ -657,7 +657,7 @@ body.porta #bmenu,body.porta #bgm{visibility:hidden}body.porta #contaOv{flex-dir
 <div class="ov" id="natalOv" hidden><div class="box"><button type="button" class="xclose" id="ntX" title="Fechar (Esc)" aria-label="Fechar">×</button><h2>Presente de Natal</h2><p class="sub" id="ntSub"></p><div id="ntDias"></div><p id="ntMsg" role="status"></p><button class="go" id="ntPega"></button></div></div>
 <div id="spec" hidden></div>
 <div id="ec" hidden><div id="ecTopo"><b id="ecTempo" role="timer"></b><span id="ecFase"></span><small id="ecRod"></small></div><div id="ecEu"></div><div id="ecPe"><div id="ecMag"></div><div id="ecCards"></div></div></div>
-<div id="ecVenda" hidden><h2>Você procura!</h2><b id="ecConta"></b><p>Os outros estão virando objetos e se escondendo.</p><p id="ecDica" class="sub"></p></div>
+<div id="ecVenda" hidden><h2>Você procura!</h2><b id="ecConta"></b><p id="ecDica" class="sub"></p></div>
 <div id="cr" hidden><div id="crPista"></div><div id="crLugar"></div><div id="crInfo"></div><div id="crFim" role="timer" hidden></div><div id="crPe"><div id="crMag"></div><div id="crCards"></div></div></div>
 <div class="ov" id="placOv" hidden><div class="box"><header><span id="plT"></span><h2 id="plV"></h2></header><div id="plL"></div><footer><span id="plF"></span><button class="go" id="plOk">Continuar</button></footer></div></div>
 <div id="susto"><img alt=""></div>
@@ -717,15 +717,15 @@ body.porta #bmenu,body.porta #bgm{visibility:hidden}body.porta #contaOv{flex-dir
 <div id="filme" hidden><i></i><p id="fmLeg"></p><div id="fmLogo">Abracatapa</div><div id="fmClarao"></div><button id="fmPula">Pular ›</button><i></i></div>
 <div id="abre"><h1>Abracatapa</h1><p id="abConta"><span id="abQuem">Abrindo a ilha…</span><span id="abCris" hidden></span></p><button class="go" hidden>Entrar na ilha</button><button class="ghost" id="abSai" hidden>Sair da conta</button></div>
 <div id="bmCarrega">Preparando a ilha…</div>
-<script src="tela-cheia.js?v=80"></script>
-<script src="js/motor.js?v=80"></script>
-<script src="js/magias.js?v=80"></script>
-<script src="js/rede.js?v=80"></script>
-<script src="js/loja.js?v=80"></script>
-<script src="js/telas.js?v=80"></script>
-<script src="js/conta.js?v=80"></script>
-<script src="js/natal.js?v=80"></script>
-<script src="js/corrida.js?v=80"></script>
-<script src="js/sons.js?v=80"></script>
-<script src="js/esconde.js?v=80"></script>
-<script type="module" src="js/jogo3d.js?v=80"></script>
+<script src="tela-cheia.js?v=81"></script>
+<script src="js/motor.js?v=81"></script>
+<script src="js/magias.js?v=81"></script>
+<script src="js/rede.js?v=81"></script>
+<script src="js/loja.js?v=81"></script>
+<script src="js/telas.js?v=81"></script>
+<script src="js/conta.js?v=81"></script>
+<script src="js/natal.js?v=81"></script>
+<script src="js/corrida.js?v=81"></script>
+<script src="js/sons.js?v=81"></script>
+<script src="js/esconde.js?v=81"></script>
+<script type="module" src="js/jogo3d.js?v=81"></script>
