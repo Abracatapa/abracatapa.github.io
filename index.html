@@ -389,6 +389,7 @@ details.how p{margin:8px 0 0;line-height:1.5;max-width:70ch}
 .mnu button{grid-column:1/3;display:flex;align-items:center;gap:14px;text-align:left;border:0;padding:0 34px 0 0;min-height:74px;color:#fff;background:linear-gradient(90deg,var(--c),color-mix(in srgb,var(--c) 55%,#1d1019));clip-path:polygon(0 0,100% 0,calc(100% - 20px) 50%,100% 100%,0 100%);transition:transform .16s cubic-bezier(.2,.9,.3,1.3),filter .16s}
 .mnu button:hover,.mnu button:focus-visible{transform:translateX(10px);filter:brightness(1.18);outline:0}.mnu i{font-style:normal;font-size:34px;width:74px;align-self:stretch;display:flex;align-items:center;justify-content:center;background:rgba(20,8,16,.32);flex:none}.mnu span{flex:1;display:flex;flex-direction:column}.mnu b{font:400 25px/1.1 var(--font-d)}.mnu small{font-size:14px;font-weight:700;color:#ffeedd}.mnu em{background:rgba(20,8,16,.5);padding:4px 10px;border-radius:99px}
 .mnu #ntBotao{min-height:58px}.mnu #ntBotao i{font-size:28px}.mnu #ntBotao b{font-size:21px}.mnu #ntBotao.tem i{animation:ntPula 2.4s infinite}@keyframes ntPula{0%,70%,100%{transform:none}78%{transform:rotate(-12deg) scale(1.12)}86%{transform:rotate(10deg) scale(1.12)}}
+#cartaoOv .box{max-width:440px;width:100%;box-sizing:border-box;text-align:center;align-items:center;gap:14px;border-color:var(--gold)}#caFoto{width:min(300px,100%);aspect-ratio:1;object-fit:cover;border-radius:16px;border:6px solid #fff3cf;box-sizing:border-box;transform:rotate(-2deg);box-shadow:0 8px 22px rgba(0,0,0,.45)}#caLado{display:flex;flex-direction:column;gap:10px;align-items:center;width:100%}#caTexto{margin:0;font-size:27px;line-height:1.15;text-wrap:balance}#caGemas{margin:0;font:400 32px/1.1 var(--font-d);color:var(--gold)}#caMsg{margin:0;font-weight:800;text-wrap:balance}#caMsg:empty{display:none}#caPega{width:100%}#cartaoOv.novo #caFoto{animation:caVem .6s cubic-bezier(.2,.9,.3,1.4)}@keyframes caVem{0%{transform:rotate(9deg) scale(.7)}100%{transform:rotate(-2deg)}}@media (prefers-reduced-motion:reduce){#cartaoOv.novo #caFoto{animation:none}}
 #natalOv .box{max-width:760px;width:100%;box-sizing:border-box}#natalOv .sub,#ntMsg{margin:0;line-height:1.45}#ntMsg{min-height:1.45em;font-weight:800;color:var(--gold)}#ntDias{display:grid;grid-template-columns:repeat(5,1fr);gap:8px}
 .ntD{display:flex;flex-direction:column;align-items:center;gap:4px;padding:8px 4px;border-radius:12px;border:2px solid var(--line);background:#1d1019;text-align:center;min-width:0}.ntD small{color:var(--dim);font-weight:800;font-size:13px}.ntD span{width:100%;aspect-ratio:1;max-height:112px;display:flex;align-items:center;justify-content:center;font-size:42px}.ntD img{height:100%;max-width:100%;border-radius:9px;object-fit:cover}.ntD b{font-size:14px;line-height:1.2;flex:1;display:flex;align-items:center}.ntD em{font-style:normal;font-weight:800;font-size:13px;color:#8fd9a0}
 .ntD.vez{border-color:var(--gold);background:#3a2418}.ntD.vez em{color:var(--gold)}.ntD.foi{border-color:#3f7a55;background:#16241d}.ntD.novo{animation:ntNovo .5s cubic-bezier(.2,.9,.3,1.5)}@keyframes ntNovo{0%{transform:scale(.82)}100%{transform:none}}
@@ -422,7 +423,7 @@ body:has(#abre:not([hidden])) #bmenu,body:has(#abre:not([hidden])) #bgm,body:has
 .tH h2{font-size:20px}.tH .ghost{min-height:36px;padding:5px 11px}.tS{grid-template-columns:1fr minmax(290px,40%);gap:6px 8px;padding-top:calc(6px + var(--st));padding-bottom:calc(6px + var(--sb))}#slGrade{gap:5px}.c8{border-width:2px}.c8>b{font-size:13px;padding:4px 2px 3px}.c8>small{font-size:11px;padding:3px 2px}.c8b button{min-height:32px;font-size:12px}.c8b{flex-wrap:nowrap!important}.c8b button{padding:2px 1px}.c8b .dfb{order:0!important;flex:1 1 auto!important;border-bottom:0!important}.c8b button:first-child{flex-basis:28px}.c8m{font-size:11px}.c8m b{font-size:26px}
 .slLado{padding:7px;gap:6px}.slOp button{min-height:34px;font-size:14px}.slLado .go{font-size:19px;padding:8px}.slLado footer{flex-direction:column}.bmC .ghost{min-height:34px;font-size:13px}#slConv b{font-size:21px}#ljCat button{min-height:38px;font-size:13px;padding:2px 6px}#ljCat{flex-wrap:nowrap}#ljCat i{display:none}#lvGrade{grid-template-columns:repeat(auto-fill,minmax(112px,1fr));gap:7px}.pcL b{font-size:13px;padding-top:5px}.pcL small{font-size:11px;padding-bottom:5px}#lvPe{min-height:44px}#lvPe .go{font-size:17px;padding:8px 16px}#lvNome{font-size:17px}#lvInfo{font-size:12px}.tL{padding-block:8px}}
 @media (max-width:560px){#ntDias{gap:5px}.ntD{padding:6px 2px}.ntD span{font-size:28px}.ntD b{font-size:11.5px}.ntD small,.ntD em{font-size:11px}}
-@media (orientation:landscape) and (max-height:520px){#natalOv .box{gap:7px;padding:12px 14px}#natalOv .sub{font-size:13px;padding-right:36px}#natalOv h2{font-size:20px}#ntMsg:empty{display:none}#ntMsg{font-size:14px}.ntD span{max-height:62px;font-size:30px}.ntD{padding:5px 3px;gap:2px}.ntD b{font-size:12.5px}.mnu #ntBotao{min-height:42px}.mnu #ntBotao i{font-size:20px}.mnu #ntBotao b{font-size:16px}#natalOv .go{padding:9px}}
+@media (orientation:landscape) and (max-height:520px){#cartaoOv .box{max-width:620px;flex-direction:row;padding:16px 20px;gap:22px}#caFoto{width:auto;height:min(270px,68vh);flex:none}#caTexto{font-size:23px;padding-right:26px}#natalOv .box{gap:7px;padding:12px 14px}#natalOv .sub{font-size:13px;padding-right:36px}#natalOv h2{font-size:20px}#ntMsg:empty{display:none}#ntMsg{font-size:14px}.ntD span{max-height:62px;font-size:30px}.ntD{padding:5px 3px;gap:2px}.ntD b{font-size:12.5px}.mnu #ntBotao{min-height:42px}.mnu #ntBotao i{font-size:20px}.mnu #ntBotao b{font-size:16px}#natalOv .go{padding:9px}}
 @media (orientation:portrait){#filme i{height:23vh}#fmLeg{bottom:26vh}#fmLogo{top:26vh}#fmPula{bottom:calc(23vh - 54px)}.tE,.tE[data-t=online],.tE[data-t=criar]{left:0;top:auto;bottom:0;width:100%;height:60%;padding:18px 18px calc(16px + var(--sb));background:var(--cx);border-radius:18px 18px 0 0;justify-content:flex-start;overflow:auto}.tE h1{font-size:40px;text-align:center}.mnu button{min-height:62px}
 .tS{display:flex;flex-direction:column;padding-inline:10px;gap:8px}.tS .tH{flex-wrap:wrap}#slConv{margin-left:0}#slGrade{flex:0 0 46%;gap:6px}.c8{border-width:2px}.c8>b{font-size:13px;padding:5px 2px 4px}.c8>small{font-size:11px;padding:4px 2px}.c8m{font-size:11px}.c8m b{font-size:28px}.slLado{flex:1}.tL{left:0;width:100%;top:auto;height:62%;border-radius:18px 18px 0 0;padding:14px 14px calc(12px + var(--sb))}#ljCat{flex-wrap:nowrap;overflow-x:auto}#ljCat button{white-space:nowrap}#lvGrade{grid-template-columns:repeat(auto-fill,minmax(104px,1fr))}}
 #shopOv{background:rgba(20,7,12,.62)}#shopOv{overflow:hidden}#shopOv #ljCaixa{box-sizing:border-box;max-width:1100px;height:min(100%,780px);gap:10px;overflow:hidden;padding:16px 18px}
@@ -655,6 +656,7 @@ body.porta #bmenu,body.porta #bgm{visibility:hidden}body.porta #contaOv{flex-dir
     <div class="ctPe"><button type="button" class="ghost" id="ctTroca"></button><button type="button" class="ghost" id="ctSem">Jogar sem conta</button><button type="button" class="ghost" id="ctEsq">Esqueci a senha</button><button type="button" class="ghost" id="ctSai">Sair da conta</button><button type="button" class="ghost" id="ctApaga">Apagar conta</button></div>
   </form>
 </div>
+<div class="ov" id="cartaoOv" hidden><div class="box" role="dialog" aria-modal="true" aria-labelledby="caTexto"><button type="button" class="xclose" id="caX" title="Fechar (Esc)" aria-label="Fechar">×</button><img id="caFoto" alt=""><div id="caLado"><h2 id="caTexto"></h2><p id="caGemas"></p><p id="caMsg" role="status"></p><button class="go" id="caPega"></button></div></div></div>
 <div class="ov" id="natalOv" hidden><div class="box"><button type="button" class="xclose" id="ntX" title="Fechar (Esc)" aria-label="Fechar">×</button><h2>Presente de Natal</h2><p class="sub" id="ntSub"></p><div id="ntDias"></div><p id="ntMsg" role="status"></p><button class="go" id="ntPega"></button></div></div>
 <div id="spec" hidden></div>
 <div id="ec" hidden><div id="ecTopo"><b id="ecTempo" role="timer"></b><span id="ecFase"></span><small id="ecRod"></small></div><div id="ecEu"></div><div id="ecPe"><div id="ecMag"></div><div id="ecCards"></div></div></div>
@@ -718,15 +720,15 @@ body.porta #bmenu,body.porta #bgm{visibility:hidden}body.porta #contaOv{flex-dir
 <div id="filme" hidden><i></i><p id="fmLeg"></p><div id="fmLogo">Abracatapa</div><div id="fmClarao"></div><button id="fmPula">Pular ›</button><i></i></div>
 <div id="abre"><h1>Abracatapa</h1><p id="abConta"><span id="abQuem">Abrindo a ilha…</span><span id="abCris" hidden></span></p><button class="go" hidden>Entrar na ilha</button><button class="ghost" id="abSai" hidden>Sair da conta</button></div>
 <div id="bmCarrega">Preparando a ilha…</div>
-<script src="tela-cheia.js?v=83"></script>
-<script src="js/motor.js?v=83"></script>
-<script src="js/magias.js?v=83"></script>
-<script src="js/rede.js?v=83"></script>
-<script src="js/loja.js?v=83"></script>
-<script src="js/telas.js?v=83"></script>
-<script src="js/conta.js?v=83"></script>
-<script src="js/natal.js?v=83"></script>
-<script src="js/corrida.js?v=83"></script>
-<script src="js/sons.js?v=83"></script>
-<script src="js/esconde.js?v=83"></script>
-<script type="module" src="js/jogo3d.js?v=83"></script>
+<script src="tela-cheia.js?v=84"></script>
+<script src="js/motor.js?v=84"></script>
+<script src="js/magias.js?v=84"></script>
+<script src="js/rede.js?v=84"></script>
+<script src="js/loja.js?v=84"></script>
+<script src="js/telas.js?v=84"></script>
+<script src="js/conta.js?v=84"></script>
+<script src="js/natal.js?v=84"></script>
+<script src="js/corrida.js?v=84"></script>
+<script src="js/sons.js?v=84"></script>
+<script src="js/esconde.js?v=84"></script>
+<script type="module" src="js/jogo3d.js?v=84"></script>
